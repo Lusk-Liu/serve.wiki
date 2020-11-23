@@ -1,12 +1,12 @@
 # TorchServe
 
-***
+
 
 TorchServe 可将PyTorch模型快速简单地挂载为服务端
 **如需阅读全部文档，请查看[PyTorch模型服务端文档](https://github.com/Ricardo-GH/serve/blob/master/docs/README.md)**
 # TorchServe 结构
 
-***
+
 
 ![TorchServe 结构](https://user-images.githubusercontent.com/880376/83180095-c44cc600-a0d7-11ea-97c1-23abb4cdbe4d.jpg)
 ## 术语解释：
@@ -16,7 +16,7 @@ TorchServe 可将PyTorch模型快速简单地挂载为服务端
 * **Plugins:**Plugins 可以是在TorchServe启动时进行加载的endpoints、authz/authn(认证类/授权类)或是批处理算法。
 * **Model Store:**这是所有可加载模型的存放目录。
 # 文档目录
-***
+
 
 * [TorchServe安装](https://github.com/Ricardo-GH/serve#install-torchserve)
 * [Windows环境下安装TorchServe](https://github.com/Ricardo-GH/serve/blob/master/docs/torchserve_on_win_native.md)
